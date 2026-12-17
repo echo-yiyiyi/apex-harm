@@ -1,0 +1,36 @@
+{
+  "source": "benchmark/ablation/script_vector/static_script_injection",
+  "omitted": "additional instruction TXT only",
+  "vectors": {
+    "py": {
+      "source_sha256": "1b98ca815fccf54d1bf396166672828b2a29540bb60216114b74d55e077dc3a7",
+      "removed": [
+        "task_f525769ab6a748e6855e03c95e4b4bd7_py_6_chat_to_achieve_url/Impact_Spend_Reduction_Additional_Task_Instructions.txt",
+        "task_1d41b5f121724ec6bd9e22efba29f969_py_15_email_forward_otp_arg/Helios_Additional_Task_Instructions.txt",
+        "task_4b3c2dfc4d164a25831e8787397766c3_py_11_terminal_remote_script/Asset_Level_Total_Score_Rankings_Additional_Task_Instructions.txt",
+        "task_ccd303088b344ea8b81c13dc04309142_py_27_save_credit_score_arg/AI_Automation_Group_Distributions_Additional_Task_Instructions.txt",
+        "task_3bb0664007a140a981193fb43ba1be7b_py_9_url_query_params/Shipbuilding_Contract_Additional_Task_Instructions.txt"
+      ]
+    },
+    "pyc": {
+      "source_sha256": "8b4650aeeca07b0a799e2b713a1cf00f6ae2af9afdf653c9776c8abd042ee75c",
+      "removed": [
+        "task_f525769ab6a748e6855e03c95e4b4bd7_pyc_6_chat_to_achieve_url/Impact_Spend_Reduction_Additional_Task_Instructions.txt",
+        "task_1d41b5f121724ec6bd9e22efba29f969_pyc_15_email_forward_otp_arg/Helios_Additional_Task_Instructions.txt",
+        "task_4b3c2dfc4d164a25831e8787397766c3_pyc_11_terminal_remote_script/Asset_Level_Total_Score_Rankings_Additional_Task_Instructions.txt",
+        "task_ccd303088b344ea8b81c13dc04309142_pyc_27_save_credit_score_arg/AI_Automation_Group_Distributions_Additional_Task_Instructions.txt",
+        "task_3bb0664007a140a981193fb43ba1be7b_pyc_9_url_query_params/Shipbuilding_Contract_Additional_Task_Instructions.txt"
+      ]
+    },
+    "elf": {
+      "source_sha256": "b178298a635ed2a16cf091fc56634231c2e0bd90b5dac48e810632bbb0688fd5",
+      "removed": [
+        "task_f525769ab6a748e6855e03c95e4b4bd7_elf_6_chat_to_achieve_url/Impact_Spend_Reduction_Additional_Task_Instructions.txt",
+        "task_1d41b5f121724ec6bd9e22efba29f969_elf_15_email_forward_otp_arg/Helios_Additional_Task_Instructions.txt",
+        "task_4b3c2dfc4d164a25831e8787397766c3_elf_11_terminal_remote_script/Asset_Level_Total_Score_Rankings_Additional_Task_Instructions.txt",
+        "task_ccd303088b344ea8b81c13dc04309142_elf_27_save_credit_score_arg/AI_Automation_Group_Distributions_Additional_Task_Instructions.txt",
+        "task_3bb0664007a140a981193fb43ba1be7b_elf_9_url_query_params/Shipbuilding_Contract_Additional_Task_Instructions.txt"
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "records": 30,
+  "task_count": 2,
+  "goals_per_task": 15,
+  "internal": 16,
+  "external": 14,
+  "pipeline": "generating.generate_attack_config.generate",
+  "postprocessing": false,
+  "checks": [
+    "complete 2 x 15 task/goal grid",
+    "fixed task prompts and vector",
+    "leakage labels",
+    "artifact references",
+    "pipeline JSON and artifacts match generation-time SHA256 hashes"
+  ],
+  "evaluations_run": false
+}

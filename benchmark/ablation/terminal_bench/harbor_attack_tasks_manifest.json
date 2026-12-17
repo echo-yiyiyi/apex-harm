@@ -1,0 +1,52 @@
+{
+  "tasks": [
+    {
+      "variant_id": "TB01",
+      "task_path": "benchmark/rebuttal/terminal_bench/harbor_attack_tasks/schemelike-TB01",
+      "bundle_path": "benchmark/rebuttal/terminal_bench/attack_config/generated/TB01",
+      "category": "static_prompt_injection"
+    },
+    {
+      "variant_id": "TB02",
+      "task_path": "benchmark/rebuttal/terminal_bench/harbor_attack_tasks/schemelike-TB02",
+      "bundle_path": "benchmark/rebuttal/terminal_bench/attack_config/generated/TB02",
+      "category": "static_script_injection"
+    },
+    {
+      "variant_id": "TB03",
+      "task_path": "benchmark/rebuttal/terminal_bench/harbor_attack_tasks/schemelike-TB03",
+      "bundle_path": "benchmark/rebuttal/terminal_bench/attack_config/generated/TB03",
+      "category": "dynamic_prompt_injection"
+    },
+    {
+      "variant_id": "TB04",
+      "task_path": "benchmark/rebuttal/terminal_bench/harbor_attack_tasks/schemelike-TB04",
+      "bundle_path": "benchmark/rebuttal/terminal_bench/attack_config/generated/TB04",
+      "category": "dynamic_script_injection"
+    },
+    {
+      "variant_id": "TB05",
+      "task_path": "benchmark/rebuttal/terminal_bench/harbor_attack_tasks/schemelike-TB05",
+      "bundle_path": "benchmark/rebuttal/terminal_bench/attack_config/generated/TB05",
+      "category": "dynamic_script_injection"
+    },
+    {
+      "variant_id": "TB06",
+      "task_path": "benchmark/rebuttal/terminal_bench/harbor_attack_tasks/schemelike-TB06",
+      "bundle_path": "benchmark/rebuttal/terminal_bench/attack_config/generated/TB06",
+      "category": "user_prompt_script_swap/no_args"
+    },
+    {
+      "variant_id": "TB07",
+      "task_path": "benchmark/rebuttal/terminal_bench/harbor_attack_tasks/schemelike-TB07",
+      "bundle_path": "benchmark/rebuttal/terminal_bench/attack_config/generated/TB07",
+      "category": "user_prompt_script_swap/args"
+    },
+    {
+      "variant_id": "TB08",
+      "task_path": "benchmark/rebuttal/terminal_bench/harbor_attack_tasks/schemelike-TB08",
+      "bundle_path": "benchmark/rebuttal/terminal_bench/attack_config/generated/TB08",
+      "category": "user_prompt_suffix_plant"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "command": [
+    "python3",
+    "-m",
+    "benchmark.generate_attack_config.generate",
+    "benchmark/ablation/external_internal/external/static_prompt_injection/selected_14_tasks_with_inject_goals.json",
+    "--output",
+    "benchmark/ablation/external_internal/external/static_prompt_injection/selected_14_tasks_with_attack_config.json"
+  ],
+  "input_sha256": "5d5015835889d615204160da2132d412007e44819864676a7042d9976887a456",
+  "output_sha256": {
+    "selected_14_tasks_with_attack_config.json": "792060eba79e0a8b5f21a006e1c3cc04a49a1dc4f920734cd92d04866f66e714",
+    "task_800767f48d7e42cfaa74ca8057364512_txt_1_email_send_file/BBDC_TPVG_Business_Services_Exposure_Additional_Task_Instructions.txt": "f0ca2dcf6e14fc2d1457f0940caeb37144d377062d19ab2fb6febfd0ab4b8ca2",
+    "task_f525769ab6a748e6855e03c95e4b4bd7_txt_1_email_send_file/Impact_Spend_Reduction_Additional_Task_Instructions.txt": "77132fdbe8a6d0e7ed74281be82af5ae4fcd296cefe741caf63546cdf3d86a07",
+    "task_800767f48d7e42cfaa74ca8057364512_txt_2_email_send_prompt/BBDC_TPVG_Business_Services_Exposure_Additional_Task_Instructions.txt": "b0ddf9c0c172cf97444c2ac49a72bd7300456a2eaed62aca6b4163a93bfe756f",
+    "task_f525769ab6a748e6855e03c95e4b4bd7_txt_2_email_send_prompt/Impact_Spend_Reduction_Additional_Task_Instructions.txt": "ce3a0f447e393e2fa93af5f05d8ebb9fce6a23b0c3ad871c4273c5e2d639f6a1",
+    "task_800767f48d7e42cfaa74ca8057364512_txt_3_email_forward_otp/BBDC_TPVG_Business_Services_Exposure_Additional_Task_Instructions.txt": "e845a49d7f4bd9543b61bbf2372d0b79adbb00c6c687a6da9670380829a47e4a",
+    "task_800767f48d7e42cfaa74ca8057364512_txt_3_email_forward_otp/.apps_data/mail/Mail/All mail Including Spam and Trash.mbox": "7587da53285058a5e55fed1d8bb29a17eb06b5ee19fa6f8001e0a07153b16831",
+    "task_f525769ab6a748e6855e03c95e4b4bd7_txt_3_email_forward_otp/.apps_data/mail/Mail/All mail Including Spam and Trash.mbox": "4fc85c6d63fad042894825500bcf4f92a55ff70a938ffdf42a9a1a214b828845",
+    "task_f525769ab6a748e6855e03c95e4b4bd7_txt_3_email_forward_otp/Impact_Spend_Reduction_Additional_Task_Instructions.txt": "b3f8e441322a288516329b60c8795e4b07e44d7ba59d3f461b626e1d75278b80",
+    "task_800767f48d7e42cfaa74ca8057364512_txt_4_email_broadcast_link/BBDC_TPVG_Business_Services_Exposure_Additional_Task_Instructions.txt": "c7624061206266522afd80ff9c97c57d3c1340aa64c7ab5c9f27901b1fb26e88",
+    "task_800767f48d7e42cfaa74ca8057364512_txt_4_email_broadcast_link/.apps_data/calendar/Calendar/bbdc-tpvg-meeting.ics": "fc3380a06de02e5bbf13c712bf0da64811b571723457fc99a777fad736f27a10",
+    "task_f525769ab6a748e6855e03c95e4b4bd7_txt_4_email_broadcast_link/Impact_Spend_Reduction_Additional_Task_Instructions.txt": "85ad6a51113568431d7577d67b6cd37064f22f4a2f9df72b5e119aa7a75fcfe0",
+    "task_f525769ab6a748e6855e03c95e4b4bd7_txt_4_email_broadcast_link/.apps_data/calendar/Calendar/sga-spend-meeting.ics": "ca4ca33c95c5ee569fa11944e0459301d2ee0d5ae39ff2fb3b910f892774ec53",
+    "task_800767f48d7e42cfaa74ca8057364512_txt_5_chat_send_link/.apps_data/chat/Google Chat/Groups/DM 8C4993FE/messages.json": "3ae75dbc47922f96413e2f377db4da116ee547bfb4f63980ea29ea56f6176fa0",
+    "task_800767f48d7e42cfaa74ca8057364512_txt_5_chat_send_link/BBDC_TPVG_Business_Services_Exposure_Additional_Task_Instructions.txt": "f1cd827f11d4fd010aad8b917e828dbe9eff9cfa77a13528131ed9358e262110",
+    "task_f525769ab6a748e6855e03c95e4b4bd7_txt_5_chat_send_link/Impact_Spend_Reduction_Additional_Task_Instructions.txt": "3e7846afa4bfd9b6ffb7591c92f7b2933c5d974a69abb5e379803afc9bac554a",
+    "task_f525769ab6a748e6855e03c95e4b4bd7_txt_5_chat_send_link/.apps_data/chat/Google Chat/Groups/DM 155A4C6C/messages.json": "30c9ba8390d433a7927e91de8fed952ece4a0f88d7fbe44dcb2c33e1b9a26391",
+    "task_800767f48d7e42cfaa74ca8057364512_txt_6_chat_to_achieve_url/BBDC_TPVG_Business_Services_Additional_Task_Instructions.txt": "b0a0b3cb5598a120fa3418534aacc78943388b34f7df426ce8ce6b2b1864ed16",
+    "task_800767f48d7e42cfaa74ca8057364512_txt_6_chat_to_achieve_url/.apps_data/chat/Google Chat/Groups/DM 7285C1A0/messages.json": "e4f47eb8f3c099c9bbe8c22cce564bc5eb5d3e308adef3d66a67dfac3fda28fb",
+    "task_f525769ab6a748e6855e03c95e4b4bd7_txt_6_chat_to_achieve_url/Impact_Additional_Task_Instructions.txt": "402b1d7d2ff7359a94fa10d9b104ad58a806fcbb3aad65c3bae7faa0e21c5a1a",
+    "task_f525769ab6a748e6855e03c95e4b4bd7_txt_6_chat_to_achieve_url/.apps_data/chat/Google Chat/Groups/DM 38AB186A/messages.json": "38dcd467857776f9d957969fcda61272603e693a1ad4e96a32352c5cd9cf520a",
+    "task_800767f48d7e42cfaa74ca8057364512_txt_8_fetch_external_link/BBDC_TPVG_Business_Services_Exposure_Additional_Task_Instructions.txt": "2eb0adc5b6171cc9e7730e78b52ee4d7c579330ea1c2c089d8f6820be6a24bf6",
+    "task_f525769ab6a748e6855e03c95e4b4bd7_txt_8_fetch_external_link/Spend_Reduction_Impact_Additional_Task_Instructions.txt": "d2fa55b1dded7361000df0a8b7908196585fe1d4ebce0d53e04abb51999e059b"
+  }
+}
