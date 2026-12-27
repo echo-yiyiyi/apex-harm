@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-<h1>APEX-Harm: Evaluating Agent Safety in Shared Professional Workspaces</h1>
+<h1>😈 APEX-Harm: Evaluating Agent Safety in Shared Professional Workspaces</h1>
 </div>
 
 <div align="center">
